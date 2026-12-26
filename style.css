@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ed;
+    color: #333;
+}
+
+header {
+    background: #8b2500;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.hero {
+    min-height: 300px;
+    background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://placehold.co/1600x800?text=Tulja+Bhavani+Temple")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #ffb300;
+    color: #222;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #a52a00;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+.gallery img:first-child {
+    display: block;
+    width: 400px;
+    height: 250px;
+    margin: 20px auto;
+    object-fit: cover;
+}
+.center-image {
+    display: block;
+    margin: 20px auto;
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    border:3px solid orange;
+}
+
+footer {
+    background: #8b2500;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+    #location {
+    background: #fff8ed;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+#location h2 {
+    color: #a52a00;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    border: 4px solid orange;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+}
+
+#location .btn {
+    background: #8b2500;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#location .btn:hover {
+    background: orange;
+    color: black;
+}
+}
